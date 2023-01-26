@@ -4,4 +4,6 @@ This page provides a collection of out of the box mappings for performing common
 
 ## SIoTRx: validate and insert RDF triples into triplestore
 
-`lore ipsum factum salva`
+```
+lore ipsum factum salva
+```
