@@ -1,1 +1,0 @@
-This page provides a collection of out of the box mappings for performing common operations.
