@@ -4,6 +4,8 @@ This page provides a collection of out of the box mappings for performing common
 
 ## SIoTRx: validate and insert RDF triples into triplestore
 
+In this example we can see the translation of an XML file into RDF, subsequently validated by means of SHACL shapes obtained by means of a GET request. Once validated, if the conforms is True, the triples will be sent by batches to the described triplestore.
+
 ```
 <#assign xpath=handlers('XmlHandler')>
 <#assign jpath=handlers("JsonHandler")>
