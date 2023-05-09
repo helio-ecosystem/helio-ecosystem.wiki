@@ -1,6 +1,6 @@
 This page provides a collection of out of the box mappings for performing common operations.
 
-* [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-insert-triples-into-graphdb-with-post)
+* [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-provide-default-value-to-a-variable-provided-as-url-argument)
 
 * [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-insert-triples-into-graphdb-with-post)
 
