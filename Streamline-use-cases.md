@@ -2,7 +2,18 @@ This page provides a collection of out of the box mappings for performing common
 
 * [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-insert-triples-into-graphdb-with-post)
 
+* [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-insert-triples-into-graphdb-with-post)
+
 * [SIoTRx: validate and insert RDF triples into triplestore](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-Starting/_edit#siotrx-validate-and-insert-rdf-triples-into-triplestore)
+
+## SIoTRx: provide default value to a variable provided as URL argument
+
+The following excerpt shows a mapping that has a variable `arg` which value is expected to be injected from a parameter given by a user. However, since it may occur that a user does not provide any value the mapping should initialize it with a default value. The following example show how.
+
+```
+<#assign var = arg!'0'> <#-- If no value is provided then var value is 0 -->
+```
+
 
 ## SIoTRx: insert triples into GraphDB with POST
 
