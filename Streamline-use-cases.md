@@ -1,6 +1,32 @@
 This page provides a collection of out of the box mappings for performing common operations.
 
+* [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-Starting/_edit#siotrx-validate-and-insert-rdf-triples-into-triplestore)
+
 * [SIoTRx: validate and insert RDF triples into triplestore](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-Starting/_edit#siotrx-validate-and-insert-rdf-triples-into-triplestore)
+
+## SIoTRx: insert triples into GraphDB with POST
+
+
+The following excerpt displays how to store a set of triples, stored in the `rdf` variable, into a named graph which URI is given by the variable `namedGraph`.  The triple store in use is a GraphDB that has a repository within called `data-cloud` and deployed at `http://localhost:7200`.
+
+```
+<#assign rdf = "..."> <#-- Inject in this variable your RDF in n-triples -->
+<#assign namedGraph="..."> <#-- Inject in this variable the URI of your named graph -->
+<#assign body="INSERT DATA { GRAPH <"+namedGraph+">  { " +rdf+ " } }">
+<#assign url="http://localhost:7200/repositories/data-cloud/statements">
+<#assign dataset>
+{
+            "method": "POST",
+            "url": "[=url]",
+            "body": "[=body?js_string]",
+            "headers" : {  "Content-Type" : "application/sparql-update" }
+}
+</#assign>
+
+<#assign result = providers("HttpProvider",dataset)>
+[=result]
+```
+
 
 ## SIoTRx: validate and insert RDF triples into triplestore
 
