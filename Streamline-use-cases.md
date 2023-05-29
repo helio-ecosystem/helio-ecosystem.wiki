@@ -1,10 +1,52 @@
 This page provides a collection of out of the box mappings for performing common operations.
+* [Freemarker: cast JSON variable to String](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases/_edit#freemarker-cast-json-variable-to-string)
 
 * [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-provide-default-value-to-a-variable-provided-as-url-argument)
 
 * [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-insert-triples-into-graphdb-with-post)
 
 * [SIoTRx: validate and insert RDF triples into triplestore](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-Starting/_edit#siotrx-validate-and-insert-rdf-triples-into-triplestore)
+
+## Freemarker: cast JSON variable to String
+
+In order to print a JSON variable it has to be casted into a String one. For doing that the [following macro](https://gist.github.com/ruudud/698035f96e860ef85d3f) can be used:
+
+```
+<#assign foo><@objectToJson object=data.myobj /></#assign>
+[=foo?html]
+```
+The definition of the macro is the following:
+
+```xml
+<#macro objectToJson object>
+    <@compress single_line=true>
+        <#if object?is_hash || object?is_hash_ex>
+            <#assign first="true">
+        {
+            <#list object?keys as key>
+                <#if first="false">,</#if>
+                <#assign foo = key />
+                <#assign value><@objectToJson object=object[key]!"" /></#assign>
+            "[=key]": [=value?trim]
+                <#assign first="false">
+            </#list>
+        }
+        <#elseif object?is_enumerable>
+            <#assign first="true">
+        [
+            <#list object as item>
+                <#if first="false">,</#if>
+                <#assign value><@objectToJson object=item /></#assign>
+            [=value?trim]
+                <#assign first="false">
+            </#list>
+        ]
+        <#else>
+        "[=object?trim]"
+        </#if>
+    </@compress>
+</#macro>
+```
 
 ## SIoTRx: provide default value to a variable provided as URL argument
 
