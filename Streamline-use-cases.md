@@ -1,7 +1,7 @@
 This page provides a collection of out of the box mappings for performing common operations.
 * [Freemarker: cast JSON variable to String](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases/_edit#freemarker-cast-json-variable-to-string)
 
-* [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-provide-default-value-to-a-variable-provided-as-url-argument)
+* [SIoTRx: provide default value to a variable provided as URL argument](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-provide-default-value-to-a-variable-provided-as-url-argument)
 
 * [SIoTRx: insert triples into GraphDB with POST](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-use-cases#siotrx-insert-triples-into-graphdb-with-post)
 
