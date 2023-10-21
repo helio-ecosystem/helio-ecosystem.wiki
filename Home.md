@@ -10,4 +10,4 @@ These are some of the things you can do with Helio:
 
 * [SIoTRx: validate and insert RDF triples into triplestore](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Streamline-Starting/_edit#siotrx-validate-and-insert-rdf-triples-into-triplestore)
 
-* [Publisher: quick start data publication]()
+* [Publisher: quick start data publication](https://github.com/helio-ecosystem/helio-ecosystem/wiki/Publisher-quick-start-data-publication)
