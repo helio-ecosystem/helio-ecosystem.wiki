@@ -3,8 +3,11 @@ This short tutorial aims at helping deploying a pre-configured Helio Publisher t
 
 #### 1. Download the service
 
-Access and download the [quick start release]()
-
+Access and download the [quick start release](https://github.com/helio-ecosystem/helio-publisher/releases/tag/quickstart_4.0.0). Unzip the file and the output folder must contain these files:
+* **db**: contains the publisher database where all the configurations are stored, no other data is kept or stored by the publisher only configurations of the service.
+* **README.md**: contains some indications on how to run the service.
+* **views**: is the folder that contains the HTML views used by the Publisher service.
+* **helio-publisher-X.X.X.jar**: the executable to run the  Publisher service.
 #### 2. Run the service
 In order to run the service open a **terminal** and run the following command:
 
