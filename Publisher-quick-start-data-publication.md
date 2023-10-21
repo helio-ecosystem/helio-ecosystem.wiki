@@ -1,4 +1,4 @@
-## Publisher quick start data publication
+
 This short tutorial aims at helping deploying a pre-configured Helio Publisher to showcase its basic features. This service provides configuration for publishing RDF from a `turtle` file located in a link and a SPARQL endpoint to query the published data.
 
 #### 1. Download the service
